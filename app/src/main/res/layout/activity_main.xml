@@ -124,9 +124,9 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="CELSIUS"
+                    android:text="@string/label_celsius"
                     android:textColor="@color/text_secondary"
-                    android:textSize="10sp"
+                    android:textSize="11sp"
                     android:letterSpacing="0.2" />
                 <TextView
                     android:id="@+id/tvCelsiusResult"
@@ -142,7 +142,7 @@
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@android:drawable/ic_menu_compass"
-                android:contentDescription="Celsius Icon"
+                android:contentDescription="@string/desc_celsius_icon"
                 app:tint="@color/accent_color" />
         </LinearLayout>
 
@@ -165,9 +165,9 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="FAHRENHEIT"
+                    android:text="@string/label_fahrenheit"
                     android:textColor="@color/text_secondary"
-                    android:textSize="10sp"
+                    android:textSize="11sp"
                     android:letterSpacing="0.2" />
                 <TextView
                     android:id="@+id/tvFahrenheitResult"
@@ -183,7 +183,7 @@
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@android:drawable/ic_menu_day"
-                android:contentDescription="Fahrenheit Icon"
+                android:contentDescription="@string/desc_fahrenheit_icon"
                 app:tint="@color/accent_color" />
         </LinearLayout>
 
@@ -205,9 +205,9 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="KELVIN"
+                    android:text="@string/label_kelvin"
                     android:textColor="@color/text_secondary"
-                    android:textSize="10sp"
+                    android:textSize="11sp"
                     android:letterSpacing="0.2" />
                 <TextView
                     android:id="@+id/tvKelvinResult"
@@ -223,7 +223,7 @@
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@android:drawable/ic_menu_recent_history"
-                android:contentDescription="Kelvin Icon"
+                android:contentDescription="@string/desc_kelvin_icon"
                 app:tint="@color/accent_color" />
         </LinearLayout>
 
