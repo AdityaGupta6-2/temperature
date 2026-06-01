@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Glassmorphism Palette -->
+    <color name="glass_white">#33FFFFFF</color>
+    <color name="glass_border">#66FFFFFF</color>
+    <color name="bg_gradient_start">#1A2980</color>
+    <color name="bg_gradient_end">#26D0CE</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="accent_color">#00F2FE</color>
+</resources>

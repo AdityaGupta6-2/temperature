@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Temperature Converter</string>
+    <string name="enter_temperature">Enter Temperature</string>
+    <string name="celsius_label">Celsius (°C)</string>
+    <string name="fahrenheit_label">Fahrenheit (°F)</string>
+    <string name="kelvin_label">Kelvin (K)</string>
+    <string name="select_unit">Select Unit</string>
+    <string name="enter_button">ENTER</string>
+
+    <string name="label_celsius">CELSIUS</string>
+    <string name="label_fahrenheit">FAHRENHEIT</string>
+    <string name="label_kelvin">KELVIN</string>
+
+    <string name="desc_celsius_icon">Celsius Icon</string>
+    <string name="desc_fahrenheit_icon">Fahrenheit Icon</string>
+    <string name="desc_kelvin_icon">Kelvin Icon</string>
+</resources>
